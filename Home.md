@@ -1,6 +1,6 @@
-Welcome to the Projecte-1 wiki!
+Welcome to the Project Bomber wiki!
 
-Game: [Insert game title here]
+Game: Bomberman: Panic Bomber (Neo-Geo)
 
 [Screenshot goes here]
 
