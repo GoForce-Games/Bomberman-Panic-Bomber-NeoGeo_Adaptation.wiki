@@ -55,7 +55,6 @@ The Neo Geo was initially released as an arcade system, using cartridges to stor
 
 The Neo Geo was known for its high price point, with both the arcade system and home console being significantly more expensive than other gaming systems of the time. However, it was also known for its high-quality games, which were often ports of popular arcade games. The Neo Geo was particularly popular among fighting game enthusiasts, with games like Samurai Shodown, Fatal Fury, and King of Fighters becoming cult classics.
 
-In addition to the home console and arcade system, SNK also released a handheld version of the Neo Geo, called the Neo Geo Pocket, in 1998. However, the Neo Geo Pocket did not achieve the same level of success as the home console and arcade system, and was discontinued in 1999.
 
 The Neo Geo continued to be popular throughout the 1990s, but eventually became obsolete as newer, more powerful gaming systems were released. However, it remains a beloved and iconic gaming system, and many of its classic games have been re-released on modern platforms.
 
