@@ -47,4 +47,19 @@ Bomberman: Panic Bomber received positive reviews from critics, who praised its 
 ## Legacy
 Bomberman: Panic Bomber was followed by a number of sequels, including Panic Bomber W for the WonderSwan and Panic Bomber for the Game Boy Advance. The game was also included in the Bomberman Collection compilation for the PC Engine. In addition, the game's characters have made appearances in other Bomberman spin-offs and crossover games.
 
+# About Neo Geo
+
+The Neo Geo is a video game console and arcade system developed by the Japanese company SNK (formerly known as Shin Nihon Kikaku) and released in 1990. It was marketed as a high-end home console and arcade system, and was notable for its powerful hardware, which allowed it to produce high-quality 2D graphics and sound.
+
+The Neo Geo was initially released as an arcade system, using cartridges to store the game software. It quickly gained popularity in arcades and among gamers, particularly in Japan, where it became a cult classic. In 1991, SNK released a home console version of the Neo Geo, known as the Neo Geo AES (Advanced Entertainment System), which was essentially the same hardware as the arcade system.
+
+The Neo Geo was known for its high price point, with both the arcade system and home console being significantly more expensive than other gaming systems of the time. However, it was also known for its high-quality games, which were often ports of popular arcade games. The Neo Geo was particularly popular among fighting game enthusiasts, with games like Samurai Shodown, Fatal Fury, and King of Fighters becoming cult classics.
+
+In addition to the home console and arcade system, SNK also released a handheld version of the Neo Geo, called the Neo Geo Pocket, in 1998. However, the Neo Geo Pocket did not achieve the same level of success as the home console and arcade system, and was discontinued in 1999.
+
+The Neo Geo continued to be popular throughout the 1990s, but eventually became obsolete as newer, more powerful gaming systems were released. However, it remains a beloved and iconic gaming system, and many of its classic games have been re-released on modern platforms.
+
+
+
+
 
