@@ -19,8 +19,9 @@ Team members:
 Index:
 
 [Index goes here, bullet-point list]
+
 *
-#About the game
+# About the game
 
 Bomberman: Panic Bomber is a puzzle video game developed and published by Hudson Soft in 1994. It is a spin-off of the Bomberman series, featuring the franchise's titular character in a different style of gameplay.
 
