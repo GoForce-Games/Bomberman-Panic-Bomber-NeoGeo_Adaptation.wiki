@@ -1,4 +1,4 @@
-Bienvenido a la wiki del proyecto Bomber Panic!
+Welcome to the wiki of the project Bomber Panic!
 
 Game: Bomberman: Panic Bomber (Neo-Geo)
 
