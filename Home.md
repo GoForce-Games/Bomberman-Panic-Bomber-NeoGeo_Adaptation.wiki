@@ -1,6 +1,4 @@
 Welcome to the wiki of project Bomber Panic!
-![](https://www.muycomputer.com/wp-content/uploads/2015/10/Neo-Geo-Aes-1000x576.jpg)
-![](https://i.ytimg.com/vi/k3H3e5Qtoe8/maxresdefault.jpg)
 
 Game: Bomberman: Panic Bomber (Neo-Geo)
 
@@ -33,6 +31,8 @@ Unlike the main Bomberman series which features action-packed gameplay, Panic Bo
 
 In addition to the standard mode, Panic Bomber also features a story mode where players can battle against various characters, each with their own unique abilities and strategies. The game also features a multiplayer mode where two players can battle against each other either locally or through the use of a link cable.
 
+![](https://i.ytimg.com/vi/k3H3e5Qtoe8/maxresdefault.jpg)
+
 ## Characters
 Panic Bomber features a number of characters from the Bomberman series, each with their own unique abilities and strategies. Some of the characters include:
 
@@ -59,7 +59,7 @@ In addition to the home console and arcade system, SNK also released a handheld 
 
 The Neo Geo continued to be popular throughout the 1990s, but eventually became obsolete as newer, more powerful gaming systems were released. However, it remains a beloved and iconic gaming system, and many of its classic games have been re-released on modern platforms.
 
-
+![](https://www.muycomputer.com/wp-content/uploads/2015/10/Neo-Geo-Aes-1000x576.jpg)
 
 
 
