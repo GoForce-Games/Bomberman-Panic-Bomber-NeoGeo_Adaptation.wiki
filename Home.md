@@ -1,4 +1,6 @@
 Welcome to the wiki of project Bomber Panic!
+![](https://www.muycomputer.com/wp-content/uploads/2015/10/Neo-Geo-Aes-1000x576.jpg)
+![](https://i.ytimg.com/vi/k3H3e5Qtoe8/maxresdefault.jpg)
 
 Game: Bomberman: Panic Bomber (Neo-Geo)
 
