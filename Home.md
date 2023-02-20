@@ -12,7 +12,7 @@ Team members:
 * Eric Palomares Rodriguez
 * Pau Mena Torres
 * Edgar Mesa Dominguez
-* 5th member TBD
+* Hugo Castaño Cuellar
 
 [Group Photo]
 
