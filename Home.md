@@ -47,5 +47,4 @@ Bomberman: Panic Bomber received positive reviews from critics, who praised its 
 ## Legacy
 Bomberman: Panic Bomber was followed by a number of sequels, including Panic Bomber W for the WonderSwan and Panic Bomber for the Game Boy Advance. The game was also included in the Bomberman Collection compilation for the PC Engine. In addition, the game's characters have made appearances in other Bomberman spin-offs and crossover games.
 
-## Conclusion
-Bomberman: Panic Bomber is a classic puzzle game that remains popular among fans of the Bomberman series. Its addictive gameplay and colorful graphics make it a great choice for players looking for a fun and challenging puzzle game.
+
