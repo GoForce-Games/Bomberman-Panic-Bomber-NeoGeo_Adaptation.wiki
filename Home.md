@@ -32,7 +32,7 @@ Unlike the main Bomberman series which features action-packed gameplay, Panic Bo
 In addition to the standard mode, Panic Bomber also features a story mode where players can battle against various characters, each with their own unique abilities and strategies. The game also features a multiplayer mode where two players can battle against each other either locally or through the use of a link cable.
 
 ![](https://i.ytimg.com/vi/k3H3e5Qtoe8/maxresdefault.jpg)
-![Panic Bomber start screen](https://www.video-games-museum.com/en/screenshots/NeoGeo/1/4350-title-Panic-Bomber.jpg)
+<img style="max-width:400%; height: auto" src="https://www.video-games-museum.com/en/screenshots/NeoGeo/1/4350-title-Panic-Bomber.jpg"/>
 
 ## Characters
 Panic Bomber features a number of characters from the Bomberman series, each with their own unique abilities and strategies. Some of the characters include:
