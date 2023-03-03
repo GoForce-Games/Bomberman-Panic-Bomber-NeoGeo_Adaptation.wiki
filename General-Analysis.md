@@ -14,8 +14,21 @@
 
 # Technical Profile
 The technical profile that we will explain about is from the Neo Geo, as is the supposed console that we are developing for. 
-The Neo Geo is a video game console and arcade system developed by the Japanese company SNK Corporation. The Neo Geo featured some of the most powerful hardware of its time, including a 16-bit [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) processor running at 12 MHz, a 16-bit Zilog Z80 processor running at 4 MHz, and up to 1 megabyte of system RAM.
-![Motorola 68000](https://upload.wikimedia.org/wikipedia/commons/2/28/XC68000.agr.jpg) 
-Motorola 68000 
-![Zilog Z80](https://upload.wikimedia.org/wikipedia/commons/4/40/Z84C0010FEC_LQFP.png)
-Zilog Z80
+The Neo Geo is a video game console and arcade system developed by the Japanese company SNK Corporation. The Neo Geo featured some of the most powerful hardware of its time, including a 16-bit [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) processor running at 12 MHz, a 16-bit [https://en.wikipedia.org/wiki/Zilog_Z80](Zilog Z80) coprocessor running at 4 MHz, and up to 1 megabyte of system RAM.
+
+In terms of graphics, the Neo Geo featured a custom graphics processing unit (GPU) called the Neo Geo Graphics Processor, which was capable of rendering colorful, detailed 2D graphics with up to 380 sprites on screen at once. The system supported a resolution of 320x224 pixels and a maximum frame rate of approximately 60 frames per second. The aspect ratio was 4:3.
+
+The Neo Geo had a total of 214 kilobytes of memory, which was divided into several components. The main processor, a Motorola 68000, had 64 kilobytes of memory. The Video RAM (VRAM), which was used to store graphics data, had 84 kilobytes of memory. There was also a battery-backed non-volatile random access memory (NVRAM) with 64 kilobytes of memory that was used to save game progress and high scores. Finally, the Zilog Z80, which was used as a sound processor, had 2 kilobytes of memory.
+
+The Neo Geo used game cartridges for storage of game data. The cartridges were relatively large, measuring approximately 7 x 5.5 x 1.5 inches, and were often referred to as "MVS carts" (Multi Video System cartridges). The cartridges contained read-only memory (ROM) chips that stored the game data, including graphics, sound, and game code. The maximum weights that supported that cartridges was about 330 megabits. For saving the matches, you have to use a Removable Memory Card of 8Kb.
+
+The sound chip of the Neo Geo was the [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2610).
+
+# History of the game
+The game was developed by the same team that created the original "Bomberman" game, i.e Hudson Soft, led by Shinichi Nakamoto. 
+![](https://static.wikia.nocookie.net/videojuego/images/7/7f/Hudson_Soft_%28logo%29.svg.png/revision/latest?cb=20170306152543)
+
+Hudson Soft was a Japanese video game company that was founded in Sapporo, Hokkaido in 1973. The company started out as a manufacturer of telecommunication devices and artistic photographs, but shifted its focus to video games in the late 1970s. Hudson Soft was known for developing and publishing a wide variety of games across several different platforms, including the Nintendo Entertainment System, PC Engine (TurboGrafx-16), and Super Nintendo Entertainment System and the Neo Geo.
+
+"Bomberman: Panic Bomber" is a spin-off from the main "Bomberman" series and features gameplay similar to the "Tetris" series, where players must stack falling blocks of different shapes and colors to form chains and clear the playfield.
+
