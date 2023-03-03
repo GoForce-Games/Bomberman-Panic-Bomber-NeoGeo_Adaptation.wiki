@@ -1,0 +1,9 @@
+# Genre
+[Bomberman: Panic Bomber](https://es.wikipedia.org/wiki/Bomberman:_Panic_Bomber) is a puzzle video game spin-off of the [Bomberman](https://en.wikipedia.org/wiki/Bomberman) series developed and published by Hudson Soft. It was originally released in Japan in 1994. This game is a horizontal game, meaning that the gameplay takes place on a horizontal plane, with the action moving from left to right across the screen. The blocks that players need to clear are arranged in vertical columns, but the gameplay itself is horizontal.
+
+# Similar Games
+* [Dr. Mario](https://en.wikipedia.org/wiki/Dr._Mario) is a classic puzzle game developed and published by Nintendo in 1990. Players control the titular character as he attempts to clear viruses from the playing field by matching them with colored pills. The game is divided into levels, with the speed and number of falling pills increasing as the player progresses.
+![](https://i.ytimg.com/vi/6Qqa4Qz9wWs/maxresdefault.jpg)
+
+* [Puyo Puyo](https://en.wikipedia.org/wiki/Puyo_Puyo) is a classic puzzle video game series that was first released in 1991 by Japanese game developer Compile. The game involves matching colored blobs called Puyos in groups of four or more, with the objective of clearing them from the screen and sending garbage Puyos to the opponent's side. The game features various modes, including a story mode and multiplayer mode, and has spawned numerous sequels and spin-offs. This game was original released for Arcade Machines, but after was ported to the Sega Genesis/Mega Drive, Game Boy, Super Nintendo Entertainment System (SNES), and Sega Saturn.
+![](https://i.ytimg.com/vi/Cck0M6vcOFk/maxresdefault.jpg)
