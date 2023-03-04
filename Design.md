@@ -47,3 +47,10 @@ Collision design is crucial in the game as it defines the player’s gaming expe
 * Nyokki: This small egg-shaped enemy moves in predictable patterns and explodes on contact. Nyokki is not very dangerous in itself, but it can be a nuisance when the player tries to destroy it.
 ## Gameplay
 ## Controls
+The game can be controlled with the Neo Geo controller or with the keyboard. The controls are as follows:
+
+Button A: Move the tile to the left.
+Button B: Move the tile to the right.
+Button C: Rotate the tile upwards
+Button D: rotate the tile downwards
+START button: pause the game
