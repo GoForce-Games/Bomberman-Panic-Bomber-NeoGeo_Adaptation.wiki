@@ -16,5 +16,12 @@ The island's firefighting organisation decided to send their best man, Bomberman
 As Bomberman progresses through the levels, more information about the story is unlocked and the plot unfolds. The player discovers that the "Golden Key" is the ultimate goal of Bagular and the invaders, and that they will go to any lengths to obtain it. The story culminates in an epic showdown between Bomberman and Bagular, where the fate of the island of Bombolia hangs in the balance.
 
 ## Analysis of each level
+The game contains 12 levels, each with a different set of enemies and a final boss at the end of the level. The difficulty of the game increases as the player advances in the levels. Each level features a different play grid, meaning the player must adapt to different level layouts and enemy patterns in each level.
+
+At each level, Bomberman has a limited number of lives, and if he loses all of their lives, the level starts all over again. The player must advance through the level by placing bombs to destroy the obstacles and enemies. As the player advances, you can collect items and power-ups that increase the speed, power and number of bombs that Bomberman can place.
+
+Enemies in each level have different movement patterns and strategies, some are more resistant to bombs than others, meaning the player must find creative ways to defeat the toughest enemies. Final bosses pose unique challenges to gameplay and require the player to use different strategies to beat them.
+
+Collision design is crucial in the game as it defines the player’s gaming experience because collisions cause the player and enemies to be trapped by blocks and unable to move, which can cause the loss of a life due to the explosion of a nearby bomb, which would result in the loss of a life and having to start the level again from the beginning. It can also happen that a bomb is placed in the wrong place, therefore the player has to take into account the range of bombs explosion and the area.
 ## Gameplay
 ## Controls
