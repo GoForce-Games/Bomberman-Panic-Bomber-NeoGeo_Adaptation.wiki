@@ -1,3 +1,9 @@
+# Index
+* [Genre](https://github.com/GoForce-Games/Projecte-1/wiki/General-Analysis#genre)
+* [Similar Games](https://github.com/GoForce-Games/Projecte-1/wiki/General-Analysis#similar-games)
+* [Technical Profile](https://github.com/GoForce-Games/Projecte-1/wiki/General-Analysis#technical-profile)
+* [History of the game](https://github.com/GoForce-Games/Projecte-1/wiki/General-Analysis#history-of-the-game)
+
 # Genre
 [Bomberman: Panic Bomber](https://es.wikipedia.org/wiki/Bomberman:_Panic_Bomber) is a puzzle video game spin-off of the [Bomberman](https://en.wikipedia.org/wiki/Bomberman) series developed and published by Hudson Soft. It was originally released in Japan in 1994. This game is a horizontal game, meaning that the gameplay takes place on a horizontal plane, with the action moving from left to right across the screen. The blocks that players need to clear are arranged in vertical columns, but the gameplay itself is horizontal.
 
