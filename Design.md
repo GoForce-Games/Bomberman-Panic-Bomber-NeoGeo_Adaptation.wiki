@@ -1,6 +1,6 @@
 # Index
 * [Narrative structure / Game plot](https://github.com/GoForce-Games/Projecte-1/wiki/Design#narrative-structure--game-plot)
-* Analysis of each level
+* [Analysis of each level](https://github.com/GoForce-Games/Projecte-1/wiki/Design#analysis-of-each-level)
 * Gameplay
 * Controls
 
