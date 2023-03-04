@@ -23,6 +23,9 @@ The Neo Geo had a total of 214 kilobytes of memory, which was divided into sever
 The Neo Geo used game cartridges for storage of game data. The cartridges were relatively large, measuring approximately 7 x 5.5 x 1.5 inches, and were often referred to as "MVS carts" (Multi Video System cartridges). The cartridges contained read-only memory (ROM) chips that stored the game data, including graphics, sound, and game code. The maximum weights that supported that cartridges was about 330 megabits. For saving the matches, you have to use a Removable Memory Card of 8Kb.
 
 The sound chip of the Neo Geo was the [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2610).
+![](https://i.ytimg.com/vi/EdCGfSRcxSg/maxresdefault.jpg)
+
+Neo Geo Motherboard
 
 # History of the game
 The game was developed by the same team that created the original "Bomberman" game, i.e Hudson Soft, led by Shinichi Nakamoto in 1994. 
