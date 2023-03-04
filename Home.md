@@ -15,6 +15,8 @@ Team members:
 * Hugo Castaño Cuellar
 
 [Group Photo]
+![74b80046-9f75-4d7c-ba4c-21083903d485](https://user-images.githubusercontent.com/117993994/222914726-9e7c26ed-b7f6-4290-9ac0-73f24d94d440.png)
+
 
 Index:
 
