@@ -51,7 +51,7 @@ The sound files used didn't have a name corresponding to what they're supposed t
     </tr>
     <tr>
       <td>Panic Bomber W Sound Effects (10).wav</td>
-      <td>???</td>
+      <td>Next round area name revealed</td>
     </tr>
     <tr>
       <td>Panic Bomber W Sound Effects (11).wav</td>
