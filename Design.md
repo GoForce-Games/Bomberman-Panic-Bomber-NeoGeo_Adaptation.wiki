@@ -45,7 +45,7 @@ Collision design is crucial in the game as it defines the player’s gaming expe
 
 ![funya](https://user-images.githubusercontent.com/117993994/222981205-5e713a10-4920-4ff8-b6d8-393e4cd4828b.png)
 
-* Bakebake: Has a bat-like appearance with wings, large eyes and pointed ears. Its special ability is to throw diagonal bombs. 
+* Bakebake: Has a ghost-like appearance. Its special ability is to throw diagonal bombs. 
 
 ![bakebake](https://user-images.githubusercontent.com/117993994/222981188-6c5bb0d6-3667-4572-a4ae-fd70b7936f7f.png)
 
