@@ -4,5 +4,6 @@ When entering the game, you will encounter a screen showing and animation in the
 
 ## Visual Workflow
 
-![Workflow Panic bOmber](https://user-images.githubusercontent.com/114944630/222973109-1cd7d9b3-034e-48c7-b2ce-e5dd23fca8d7.png)
+![Sin título-1](https://user-images.githubusercontent.com/114944630/222973308-1a2f2f70-2b5e-4acc-93e2-6646fd768611.png)
+
 
