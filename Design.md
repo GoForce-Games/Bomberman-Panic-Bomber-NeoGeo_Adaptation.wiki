@@ -68,7 +68,7 @@ Player 1 uses the left side of the screen as the play area while the CPU or play
 
 The characters in the game are Bomberman and the various enemies and bosses that appear in each level. The objects in the room are the walls, doors and other obstacles that can block the player's path. Score/health objects are the health kits, fuel pills and other objects that can increase the player's health or score. Controller objects include the bombs that Bomberman can place and the buttons that the player can use to move Bomberman around the grid.
 
-### Objects and Powe-Ups
+### Objects and Power-Ups
 * Bombs: Increase the number of bombs you can place.
 * Explosion: Increases the explosion range of your bombs.
 * Speed: Increases your character's movement speed.
