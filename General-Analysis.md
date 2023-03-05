@@ -39,8 +39,6 @@ The game was developed by the same team that created the original "Bomberman" ga
 
 Hudson Soft was a Japanese video game company that was founded in Sapporo, Hokkaido in 1973. The company started out as a manufacturer of telecommunication devices and artistic photographs, but shifted its focus to video games in the late 1970s. Hudson Soft was known for developing and publishing a wide variety of games across several different platforms, including the Nintendo Entertainment System, PC Engine (TurboGrafx-16), and Super Nintendo Entertainment System and the Neo Geo.
 
-"Bomberman: Panic Bomber" is a spin-off from the main "Bomberman" series and features gameplay similar to the "Tetris" series, where players must stack falling blocks of different shapes and colors to form chains and clear the playfield.
-
 This game was original released for the PC Engine/TurboGrafx-16 in 1994, but after this game was ported to different machines like the  Super Nintendo Entertainment System (1995), Sega Saturn (1996), **Neo Geo CD** (1996), Mobile Phones (2001-2003), Nintendo Wii (2007-2008), 
 PlayStation Network (2011) for the PlayStation 3 and PlayStation Portable in Japan.
 
