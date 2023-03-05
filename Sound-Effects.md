@@ -14,7 +14,7 @@ The sound files used didn't have unique names related to what they're supposed t
   <tbody>
     <tr>
       <td>Panic Bomber W Sound Effects (1).wav</td>
-      <td>Explosion</td>
+      <td>Bomb explodes on a player's area</td>
     </tr>
     <tr>
       <td>Panic Bomber W Sound Effects (2).wav</td>
