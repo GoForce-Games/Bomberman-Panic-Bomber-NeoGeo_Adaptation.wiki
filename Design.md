@@ -58,11 +58,11 @@ Collision design is crucial in the game as it defines the player’s gaming expe
 ![bugler](https://user-images.githubusercontent.com/117993994/222981195-eb93524f-bdee-4a4e-81ec-059763fe572c.png)![bugler2](https://user-images.githubusercontent.com/117993994/222981200-6bc7ddca-328d-4bf8-a817-c55b747aa23a.png)
 
 # Gameplay
-It is a puzzle game in which the player moves falling tiles. These tiles are formed by groupings of 3 Bomberman heads and can be moved and rotated by the player. When the tiles touch the bottom of the screen, the next piece drops and so on.
+It is a puzzle game in which the player moves falling tiles. These tiles are formed by groupings of 3 Bomberman heads and the player can move and rotate them. When the tiles touch the bottom of the screen, the next piece falls and so on. To win a game, the player has to hold on for as long as possible until the opponent accumulates rows until he reaches the top row and can no longer place any more pieces. In order to remove tiles you have to group the Bombermans of the same colour in groups of 3 either vertically, horizontally or diagonally. 
 
-Player 1 uses the left side of the screen as the play area, while the CPU or player 2 uses the right side. The player controls Bomberman on his grid and must place bombs in strategic locations to destroy enemies and make his way through the level. The player can also collect items and power-ups to increase the speed, power and number of bombs.
+Player 1 uses the left side of the screen as the play area, while the CPU or player 2 uses the right side. The player controls Bomberman on his grid and must place bombs in strategic locations to destroy enemies and make his way through the level. The player can also collect items and power-ups to increase speed, power and number of bombs.
 
-The characters in the game are Bomberman and the various enemies and bosses that appear in each level. The objects in the room are the walls, doors and other obstacles that can block the player's path. Score/health objects are the health kits, fuel pills and other objects that can increase the player's health or score. Controller objects include the bombs that Bomberman can place and the buttons that the player can use to move Bomberman around the grid.
+The characters in the game are Bomberman and the various enemies and bosses that appear in each level. Room objects are the walls, doors and other obstacles that can block the player's path. Score/health objects are health kits, fuel pills and other objects that can increase the player's health or score. Controller objects are the bombs that Bomberman can place and the buttons that the player can use to move Bomberman around the grid.
 
 ### Objects and Power-Ups
 * Bombs: Increase the number of bombs you can place.
