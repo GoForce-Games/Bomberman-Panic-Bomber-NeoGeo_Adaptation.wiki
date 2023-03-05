@@ -14,7 +14,7 @@ When entering the game, you will encounter a screen showing an animation in the 
 * **Bombermans in queue**: Shows the next set of Bombermans the player will get.
 * **Fire Power**: Shows the firepower, this affects the explosions and can even reach a point where it affects entire columns.
 
-The UI also includes a flat background
+The UI also includes a flat background.
 
 ![image_2023-03-05_181518130](https://user-images.githubusercontent.com/114944630/222975467-68d307cc-cf45-4a05-af66-a9559b5ef10b.png)
 
