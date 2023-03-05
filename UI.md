@@ -1,5 +1,5 @@
 # Index
-
+[Workflow of the game menus and screens](https://github.com/GoForce-Games/Projecte-1/wiki/UI#workflow-of-the-game-menus-and-screens)
 ***
 # Workflow of the game menus and screens
 
