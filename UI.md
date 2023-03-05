@@ -4,6 +4,7 @@ When entering the game, you will encounter a screen showing an animation in the 
 
 ### Visual Workflow
 ![Sin título-1](https://user-images.githubusercontent.com/114944630/222973569-576ae88b-8603-4e89-894a-28af67f21233.png)
+Visual representation of the screen workflow
 
 ***
 # UI Analysis
