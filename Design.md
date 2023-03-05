@@ -25,15 +25,23 @@ Enemies in each level have different movement patterns and strategies, some are 
 Collision design is crucial in the game as it defines the player’s gaming experience because collisions cause the player and enemies to be trapped by blocks and unable to move, which can cause the loss of a life due to the explosion of a nearby bomb, which would result in the loss of a life and having to start the level again from the beginning. It can also happen that a bomb is placed in the wrong place, therefore the player has to take into account the range of bombs explosion and the area.
 
 ### Characters
-* Baromu: Is a small furry creature with horns and a large red heart in the centre of his body. Baromu has the special ability to create heart-shaped explosions, which can cause damage to enemies and destroy obstacles on the stage. Personality-wise, Baromu is a cheerful and friendly character who always tries to help his friends and teammates.* Buroru: An alien with large eyes and an antenna on its head. Buroru's special ability is his ability to create zigzag explosions, which can cover a large area and trap enemies in their path.![baromu](https://user-images.githubusercontent.com/117993994/222981190-1e1a7a81-bc11-4e26-abe8-1e5d512b29cc.png)
-* Kurin: Has a duck-like appearance and has the special ability to throw diagonal bombs.![kurin](https://user-images.githubusercontent.com/117993994/222981207-7a7d3347-e047-450b-9e82-782996f4b9b1.png)
-* Buroru: An alien with large eyes and an antenna on its head. Buroru's special ability is his ability to create zigzag explosions, which can cover a large area and trap enemies in their path.![buroru](https://user-images.githubusercontent.com/117993994/222981203-7f33c35c-e671-4cbb-bc59-d06ed2bb50bb.png)
+* Baromu: Is a small furry creature with horns and a large red heart in the centre of his body. Baromu has the special ability to create heart-shaped explosions, which can cause damage to enemies and destroy obstacles on the stage. Personality-wise, Baromu is a cheerful and friendly character who always tries to help his friends and teammates.* Buroru: An alien with large eyes and an antenna on its head. Buroru's special ability is his ability to create zigzag explosions, which can cover a large area and trap enemies in their path.
+![baromu](https://user-images.githubusercontent.com/117993994/222981190-1e1a7a81-bc11-4e26-abe8-1e5d512b29cc.png)
+* Kurin: Has a duck-like appearance and has the special ability to throw diagonal bombs.
+![kurin](https://user-images.githubusercontent.com/117993994/222981207-7a7d3347-e047-450b-9e82-782996f4b9b1.png)
+* Buroru: An alien with large eyes and an antenna on its head. Buroru's special ability is his ability to create zigzag explosions, which can cover a large area and trap enemies in their path.
+![buroru](https://user-images.githubusercontent.com/117993994/222981203-7f33c35c-e671-4cbb-bc59-d06ed2bb50bb.png)
 * Pasu: Has an egg-like appearance with legs and arms, and is protected by a pink eggshell. He can pick up and throw bombs like any other "Bomberman" character.![pasu](https://user-images.githubusercontent.com/117993994/222981213-f3572442-2995-4680-acb7-20216e82ccd9.png)
-* Funya has a blue slime appearance, with big eyes and pointed ears. He can pick up and throw bombs like any other "Bomberman" character.![funya](https://user-images.githubusercontent.com/117993994/222981205-5e713a10-4920-4ff8-b6d8-393e4cd4828b.png)
-* Bakebake: Has a bat-like appearance with wings, large eyes and pointed ears. Its special ability is to throw diagonal bombs. ![bakebake](https://user-images.githubusercontent.com/117993994/222981188-6c5bb0d6-3667-4572-a4ae-fd70b7936f7f.png)
-* Peggi: He looks like a penguin with a scarf around his neck, and his special ability is to throw straight and cross bombs. His cute design and ability to throw bombs in different directions make him a useful and versatile choice for players.![peggi](https://user-images.githubusercontent.com/117993994/222981214-292c01fd-6cc2-4873-9524-1648b976ef48.png)
-* Kurobon: His appearance is that of a ninja with a black uniform. Kurobon can throw bombs and move quickly around the stage, making him a fearsome enemy for players.![kurobon](https://user-images.githubusercontent.com/117993994/222981209-1c90e3f2-fabb-4182-9278-c26a08d0cb36.png)
-* Bugler: The boss character of the game, his appearance is that of a dog-headed robot with big teeth and a large trunk. Bugler can fire missiles and landmines, and can also generate a protective barrier around himself.![bugler](https://user-images.githubusercontent.com/117993994/222981195-eb93524f-bdee-4a4e-81ec-059763fe572c.png)![bugler2](https://user-images.githubusercontent.com/117993994/222981200-6bc7ddca-328d-4bf8-a817-c55b747aa23a.png)
+* Funya has a blue slime appearance, with big eyes and pointed ears. He can pick up and throw bombs like any other "Bomberman" character.
+![funya](https://user-images.githubusercontent.com/117993994/222981205-5e713a10-4920-4ff8-b6d8-393e4cd4828b.png)
+* Bakebake: Has a bat-like appearance with wings, large eyes and pointed ears. Its special ability is to throw diagonal bombs. 
+![bakebake](https://user-images.githubusercontent.com/117993994/222981188-6c5bb0d6-3667-4572-a4ae-fd70b7936f7f.png)
+* Peggi: He looks like a penguin with a scarf around his neck, and his special ability is to throw straight and cross bombs. His cute design and ability to throw bombs in different directions make him a useful and versatile choice for players.
+![peggi](https://user-images.githubusercontent.com/117993994/222981214-292c01fd-6cc2-4873-9524-1648b976ef48.png)
+* Kurobon: His appearance is that of a ninja with a black uniform. Kurobon can throw bombs and move quickly around the stage, making him a fearsome enemy for players.
+![kurobon](https://user-images.githubusercontent.com/117993994/222981209-1c90e3f2-fabb-4182-9278-c26a08d0cb36.png)
+* Bugler: The boss character of the game, his appearance is that of a dog-headed robot with big teeth and a large trunk. Bugler can fire missiles and landmines, and can also generate a protective barrier around himself.
+![bugler](https://user-images.githubusercontent.com/117993994/222981195-eb93524f-bdee-4a4e-81ec-059763fe572c.png)![bugler2](https://user-images.githubusercontent.com/117993994/222981200-6bc7ddca-328d-4bf8-a817-c55b747aa23a.png)
 
 
 
