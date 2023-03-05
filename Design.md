@@ -25,7 +25,7 @@ Enemies in each level have different movement patterns and strategies, some are 
 Collision design is crucial in the game as it defines the player’s gaming experience because collisions cause the player and enemies to be trapped by blocks and unable to move, which can cause the loss of a life due to the explosion of a nearby bomb, which would result in the loss of a life and having to start the level again from the beginning. It can also happen that a bomb is placed in the wrong place, therefore the player has to take into account the range of bombs explosion and the area.
 
 ### Characters
-* Baromu: Is a small furry creature with horns and a large red heart in the centre of his body. Baromu has the special ability to create heart-shaped explosions, which can cause damage to enemies and destroy obstacles on the stage. Personality-wise, Baromu is a cheerful and friendly character who always tries to help his friends and teammates.* Buroru: An alien with large eyes and an antenna on its head. Buroru's special ability is his ability to create zigzag explosions, which can cover a large area and trap enemies in their path.
+* Baromu: Its appearance is that of a cute orange balloon and its abilities include dropping bombs to attack enemies, destroying obstacles, sliding and performing special attacks to stun enemies.
 
 ![baromu](https://user-images.githubusercontent.com/117993994/222981190-1e1a7a81-bc11-4e26-abe8-1e5d512b29cc.png)
 
