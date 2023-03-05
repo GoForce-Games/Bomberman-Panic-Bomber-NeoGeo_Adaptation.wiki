@@ -57,7 +57,7 @@ Collision design is crucial in the game as it defines the player’s gaming expe
 
 ![kurobon](https://user-images.githubusercontent.com/117993994/222981209-1c90e3f2-fabb-4182-9278-c26a08d0cb36.png)
 
-* Bugler: The boss character of the game, his appearance is that of a dog-headed robot with big teeth and a large trunk. Bugler can fire missiles and landmines, and can also generate a protective barrier around himself.
+* Bugler: The final boss of the game, his appearance is that of a dog-headed robot with big teeth and a large trunk. Bugler can fire missiles and landmines, and can also generate a protective barrier around himself.
 
 ![bugler](https://user-images.githubusercontent.com/117993994/222981195-eb93524f-bdee-4a4e-81ec-059763fe572c.png)![bugler2](https://user-images.githubusercontent.com/117993994/222981200-6bc7ddca-328d-4bf8-a817-c55b747aa23a.png)
 
