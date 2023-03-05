@@ -51,6 +51,8 @@
 ## Stage 9
 ![imatge](https://user-images.githubusercontent.com/49079760/222984039-ac45c200-f4c4-40fa-8eae-8b52fc7fdd1e.png)
 
+## 6-chain combo
+
 ## Danger (player almost defeated)
 ![imatge](https://user-images.githubusercontent.com/49079760/222983339-d62a081b-dd3f-43da-b449-731830d9e401.png)
 
