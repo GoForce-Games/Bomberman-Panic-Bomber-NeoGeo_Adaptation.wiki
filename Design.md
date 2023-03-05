@@ -49,7 +49,7 @@ Collision design is crucial in the game as it defines the player’s gaming expe
 
 ![bakebake](https://user-images.githubusercontent.com/117993994/222981188-6c5bb0d6-3667-4572-a4ae-fd70b7936f7f.png)
 
-* Peggi: He looks like a penguin with a scarf around his neck, and his special ability is to throw straight and cross bombs. His cute design and ability to throw bombs in different directions make him a useful and versatile choice for players.
+* Peggi: He looks like a penguin, his special ability is to throw straight and cross bombs. His ability to throw bombs in different directions make him a useful and versatile choice for players.
 
 ![peggi](https://user-images.githubusercontent.com/117993994/222981214-292c01fd-6cc2-4873-9524-1648b976ef48.png)
 
