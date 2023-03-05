@@ -14,7 +14,8 @@ When entering the game, you will encounter a screen showing and animation in the
 * **Bombermans in queue**: Shows the next set of Bombermans the player will get.
 * **Fire Power**: Shows the firepower, this affects the explosions and can even reach a point where it affects entire columns.
 
-![Play screen Bomberman Panic Bomber](https://user-images.githubusercontent.com/114944630/222975385-ccdde77c-7e01-4707-b7dd-5118a1189979.png)
+![image_2023-03-05_181518130](https://user-images.githubusercontent.com/114944630/222975467-68d307cc-cf45-4a05-af66-a9559b5ef10b.png)
+
 
 
 
