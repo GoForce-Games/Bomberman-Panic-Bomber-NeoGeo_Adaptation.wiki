@@ -99,7 +99,7 @@ The controls of the game "Bomberman Panic Bomber" for the NeoGeo console are:
 
 * Button B: Rotate the blocks on the stage and to cancel the menu options.
 
-* C button: Stop the blocks from falling and to activate each character's special abilities.
+* Button C: Stop the blocks from falling and to activate each character's special abilities.
 
 * Start: Is used to start the game and to pause the game at any time.
 
