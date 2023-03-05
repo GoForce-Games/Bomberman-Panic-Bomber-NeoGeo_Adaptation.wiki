@@ -20,13 +20,13 @@
 
 # Technical Profile
 The technical profile that we will explain about is from the Neo Geo, as is the supposed console that we are developing for. 
-The Neo Geo is a video game console and arcade system developed by the Japanese company SNK Corporation. The Neo Geo featured some of the most powerful hardware of its time, including a 16-bit [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) processor running at 12 MHz, a 16-bit [https://en.wikipedia.org/wiki/Zilog_Z80](Zilog Z80) coprocessor running at 4 MHz, and up to 1 megabyte of system RAM.
+The Neo Geo is a video game console and arcade system developed by the Japanese company SNK Corporation. The Neo Geo featured some of the most powerful hardware of its time, including a 16-bit [Motorola 68000](https://en.wikipedia.org/wiki/Motorola_68000) processor running at 12 MHz, a 16-bit [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) coprocessor running at 4 MHz, and up to 1 megabyte of system RAM.
 
-In terms of graphics, the Neo Geo featured a custom graphics processing unit (GPU) called the Neo Geo Graphics Processor, which was capable of rendering colorful, detailed 2D graphics with up to 380 sprites on screen at once. The system supported a resolution of 320x224 pixels and a maximum frame rate of approximately 60 frames per second. The aspect ratio was 4:3.
+On the graphics side, the Neo Geo featured a custom graphics processing unit called the "Neo Geo Graphics Processor," capable of rendering detailed and colorful 2D graphics with up to 380 sprites on screen at a time. The system supported a resolution of 320 x 224 pixels and a maximum frame rate of approximately 60 frames per second (FPS). The aspect ratio was 4:3.
 
 The Neo Geo had a total of 214 kilobytes of memory, which was divided into several components. The main processor, a Motorola 68000, had 64 kilobytes of memory. The Video RAM (VRAM), which was used to store graphics data, had 84 kilobytes of memory. There was also a battery-backed non-volatile random access memory (NVRAM) with 64 kilobytes of memory that was used to save game progress and high scores. Finally, the Zilog Z80, which was used as a sound processor, had 2 kilobytes of memory.
 
-The Neo Geo used game cartridges for storage of game data. The cartridges were relatively large, measuring approximately 7 x 5.5 x 1.5 inches, and were often referred to as "MVS carts" (Multi Video System cartridges). The cartridges contained read-only memory (ROM) chips that stored the game data, including graphics, sound, and game code. The maximum weights that supported that cartridges was about 330 megabits. For saving the matches, you have to use a Removable Memory Card of 8Kb.
+In terms of game storage, Neo Geo used game cartridges. The cartridges were relatively large, and were often referred to as "MVS carts" (Multi Video System cartridges). The cartridges contained read-only memory (ROM) chips that stored the game data, including graphics, sound, and game code. The maximum weights that supported that cartridges was about 330 megabits. For saving the matches, you have to use a Removable Memory Card of 8Kb.
 
 The sound chip of the Neo Geo was the [Yamaha YM2610](https://en.wikipedia.org/wiki/Yamaha_YM2610).
 ![](https://i.ytimg.com/vi/EdCGfSRcxSg/maxresdefault.jpg)
