@@ -2,6 +2,7 @@ Due to difficulties extracting the original SFX from the ROM files, SFX from the
 The sound files used didn't have unique names related to what they're supposed to be, so some have been generically categorized or left uncategorized.
 
 [Link to SFX folder](https://github.com/GoForce-Games/Projecte-1/tree/dev/Game%20SFX)
+
 [Link to Voices folder](https://github.com/GoForce-Games/Projecte-1/tree/dev/Game%20Voices)
 
 <table>
