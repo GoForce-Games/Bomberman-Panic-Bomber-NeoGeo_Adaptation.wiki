@@ -5,6 +5,8 @@ The sound files used didn't have unique names related to what they're supposed t
 
 [Link to Voices folder](https://github.com/GoForce-Games/Projecte-1/tree/dev/Game%20Voices)
 
+Each character has voice clips for attacking their rival, receiving damage, using a big bomb and winning a match. Due to time constraints, which files correspond to what characters and reactions has not been added to this page yet.
+
 <table>
   <thead>
     <tr>
