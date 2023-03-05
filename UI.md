@@ -9,7 +9,7 @@ When entering the game, you will encounter a screen showing an animation in the 
 # UI Analysis
 
 ### The UI of Bomberman: Panic Bomber is split in two equal halfs, but not mirrored, each one corresponds a player or an AI if there is no player 2. The HUD has 4 elements:
-* **Field**: Where the players can interact with their Bombermans, it changes it's throughout the match.
+* **Field**: Where the players can interact with their Bombermans, it changes it's background image throughout the match.
 * **Score**: Keeps track of the player's score.
 * **Bombermans in queue**: Shows the next set of Bombermans the player will get.
 * **Fire Power**: Shows the firepower, this affects the explosions and can even reach a point where it affects entire columns.
