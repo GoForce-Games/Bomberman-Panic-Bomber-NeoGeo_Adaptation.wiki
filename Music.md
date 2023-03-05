@@ -52,6 +52,7 @@
 ![imatge](https://user-images.githubusercontent.com/49079760/222984039-ac45c200-f4c4-40fa-8eae-8b52fc7fdd1e.png)
 
 ## 6-chain combo
+![imatge](https://user-images.githubusercontent.com/49079760/222988629-7da5db56-fba5-483e-8f57-4a78c2586960.png)
 
 ## Danger (player almost defeated)
 ![imatge](https://user-images.githubusercontent.com/49079760/222983339-d62a081b-dd3f-43da-b449-731830d9e401.png)
