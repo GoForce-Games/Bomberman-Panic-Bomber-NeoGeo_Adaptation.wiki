@@ -46,6 +46,11 @@ Collision design is crucial in the game as it defines the player’s gaming expe
 
 * Nyokki: This small egg-shaped enemy moves in predictable patterns and explodes on contact. Nyokki is not very dangerous in itself, but it can be a nuisance when the player tries to destroy it.
 # Gameplay
+It is a puzzle game in which the player moves falling tiles. These tiles are formed by groupings of 3 Bomberman heads and can be moved and rotated by the player. When the tiles touch the bottom of the screen, the next piece drops down and so on.
+
+Player 1 uses the left side of the screen as the play area while the CPU or player 2 uses the right side. The player controls Bomberman on his grid and must place bombs in strategic locations to destroy enemies and make his way through the level. The player can also collect items and power-ups to increase the speed, power and number of bombs.
+
+The characters in the game are Bomberman and the various enemies and bosses that appear in each level. The objects in the room are the walls, doors and other obstacles that can block the player's path. Score/health objects are the health kits, fuel pills and other objects that can increase the player's health or score. Controller objects include the bombs that Bomberman can place and the buttons that the player can use to move Bomberman around the grid.
 # Controls
 The game can be controlled with the Neo Geo controller or with the keyboard. The controls are as follows:
 * Button A: Move the tile to the left.
