@@ -22,7 +22,7 @@ Visual representation of the screen workflow
 
 The UI also includes a flat background.
 
-![image_2023-03-05_181518130](https://user-images.githubusercontent.com/114944630/222975467-68d307cc-cf45-4a05-af66-a9559b5ef10b.png)
+![](https://github.com/GoForce-Games/Projecte-1/blob/webpage/ui/Play%20screen%20Bomberman%20Panic%20Bomber.png)
 Image of the UI in a match
 
 
