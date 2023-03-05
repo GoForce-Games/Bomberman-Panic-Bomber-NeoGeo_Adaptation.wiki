@@ -25,12 +25,9 @@ Enemies in each level have different movement patterns and strategies, some are 
 Collision design is crucial in the game as it defines the player’s gaming experience because collisions cause the player and enemies to be trapped by blocks and unable to move, which can cause the loss of a life due to the explosion of a nearby bomb, which would result in the loss of a life and having to start the level again from the beginning. It can also happen that a bomb is placed in the wrong place, therefore the player has to take into account the range of bombs explosion and the area.
 
 ### Characters
-* Baromu: Is a small furry creature with horns and a large red heart in the centre of his body. Baromu has the special ability to create heart-shaped explosions, which can cause damage to enemies and destroy obstacles on the stage. Personality-wise, Baromu is a cheerful and friendly character who always tries to help his friends and teammates.* Buroru: An alien with large eyes and an antenna on its head. Buroru's special ability is his ability to create zigzag explosions, which can cover a large area and trap enemies in their path.![image](https://user-images.githubusercontent.com/117993994/222980619-bd9ed384-3802-43cb-b559-bb1b25e77501.png)
-
+* Baromu: Is a small furry creature with horns and a large red heart in the centre of his body. Baromu has the special ability to create heart-shaped explosions, which can cause damage to enemies and destroy obstacles on the stage. Personality-wise, Baromu is a cheerful and friendly character who always tries to help his friends and teammates.* Buroru: An alien with large eyes and an antenna on its head. Buroru's special ability is his ability to create zigzag explosions, which can cover a large area and trap enemies in their path.
 * Kurin: Has a pig-like appearance with a scarf around his neck and has the special ability to throw diagonal bombs.
 * Buroru: An alien with large eyes and an antenna on its head. Buroru's special ability is his ability to create zigzag explosions, which can cover a large area and trap enemies in their path.
-![image](https://user-images.githubusercontent.com/117993994/222980650-4eae89ee-57f5-4006-bc73-08c3954ec43c.png)
-
 * Pasu: Has an egg-like appearance with legs and arms, and is protected by a pink eggshell. He can pick up and throw bombs like any other "Bomberman" character.
 * Funya has a round appearance, with big eyes and pointed ears. He can pick up and throw bombs like any other "Bomberman" character.
 * Bakebake: Has a bat-like appearance with wings, large eyes and pointed ears. Its special ability is to throw diagonal bombs. 
