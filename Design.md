@@ -72,12 +72,29 @@ Player 1 uses the left side of the screen as the play area while the CPU or play
 
 The characters in the game are Bomberman and the various enemies and bosses that appear in each level. The objects in the room are the walls, doors and other obstacles that can block the player's path. Score/health objects are the health kits, fuel pills and other objects that can increase the player's health or score. Controller objects include the bombs that Bomberman can place and the buttons that the player can use to move Bomberman around the grid.
 # Controls
-The game can be controlled with the Neo Geo controller or with the keyboard. The controls are as follows:
-* Button A: Move the tile to the left.
-* Button B: Move the tile to the right.
-* Button C: Rotate the tile upwards
-* Button D: rotate the tile downwards
-* START button: pause the game
+The controls of the game "Bomberman Panic Bomber" for the NeoGeo console are as follows:
+
+* Joystick: The joystick is used to move the character around the stage and to select menu options.
+
+* Button A: The A button is used to throw bombs and activate power ups.
+
+* Button B: The B button is used to rotate the blocks on the stage and to cancel the menu options.
+
+* C button: The C button is used to stop the blocks from falling and to activate each character's special abilities.
+
+* Start: The Start button is used to start the game and to pause the game at any time.
+
+* Select: The Select button is used to select the game mode and to access other menu options.
+
+* Option button: Some controllers have an additional option button that can be used to activate different functions or to configure the controls.
+
+In addition, there are some button combinations that can be useful during the game:
+
+* Button A + Joystick: Allows you to move the bombs after they have been dropped.
+
+* Button B + Joystick: Allows you to move the blocks after they have been rotated.
+
+* Button C + Joystick: Allows you to control the direction and distance of each character's special abilities.
 
 ![image](https://user-images.githubusercontent.com/117993994/222981536-57289401-e71b-4a5d-93cf-359e2f55e61c.png)
 
