@@ -78,4 +78,7 @@ The game can be controlled with the Neo Geo controller or with the keyboard. The
 * Button C: Rotate the tile upwards
 * Button D: rotate the tile downwards
 * START button: pause the game
+
+![image](https://user-images.githubusercontent.com/117993994/222981536-57289401-e71b-4a5d-93cf-359e2f55e61c.png)
+
 ***
