@@ -61,16 +61,26 @@ Collision design is crucial in the game as it defines the player’s gaming expe
 
 ![bugler](https://user-images.githubusercontent.com/117993994/222981195-eb93524f-bdee-4a4e-81ec-059763fe572c.png)![bugler2](https://user-images.githubusercontent.com/117993994/222981200-6bc7ddca-328d-4bf8-a817-c55b747aa23a.png)
 
-
-
-
-
 # Gameplay
 It is a puzzle game in which the player moves falling tiles. These tiles are formed by groupings of 3 Bomberman heads and can be moved and rotated by the player. When the tiles touch the bottom of the screen, the next piece drops down and so on.
 
 Player 1 uses the left side of the screen as the play area while the CPU or player 2 uses the right side. The player controls Bomberman on his grid and must place bombs in strategic locations to destroy enemies and make his way through the level. The player can also collect items and power-ups to increase the speed, power and number of bombs.
 
 The characters in the game are Bomberman and the various enemies and bosses that appear in each level. The objects in the room are the walls, doors and other obstacles that can block the player's path. Score/health objects are the health kits, fuel pills and other objects that can increase the player's health or score. Controller objects include the bombs that Bomberman can place and the buttons that the player can use to move Bomberman around the grid.
+### Objects and Powe-Ups
+* Bombs: Increase the number of bombs you can place.
+* Explosion: Increases the explosion range of your bombs.
+* Speed: Increases your character's movement speed.
+* Heart: gives you an extra life.
+* Timer: Increases the time on the clock.
+* Coin: gives you extra points.
+* Cross: Eliminates all the blocks in a cross around your character.
+* Star: makes you invincible for a short period of time.
+* Switch: Activates all the switches on the stage.
+* Stone: You can use it to attack your opponents.
+* Door: allows you to advance to the next level.
+* Fireball: Gives you a special attack that burns your opponents.
+* Egg: When broken, a random power-up appears.
 # Controls
 The controls of the game "Bomberman Panic Bomber" for the NeoGeo console are:
 
