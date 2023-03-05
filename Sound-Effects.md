@@ -58,7 +58,7 @@ The sound files used didn't have unique names related to what they're supposed t
     </tr>
     <tr>
       <td>Panic Bomber W Sound Effects (12).wav</td>
-      <td>???</td>
+      <td>Line up 2 groups of 3 or more bombermen of 2 differents color</td>
     </tr>
     <tr>
       <td>Panic Bomber W Sound Effects (13).wav</td>
