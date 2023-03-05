@@ -1,6 +1,5 @@
-Due to difficulties extracting the original SFX from the ROM files, SFX from the SNES version of the game found on [sounds-resource.com](https://www.sounds-resource.com/) have been used instead.
-Most of the sound effects are played during a match.
-The sound files used didn't have a name corresponding to what they're supposed to be, so some have been generically categorized.
+Due to difficulties extracting the original SFX from the ROM files, SFX from the SNES version of the game found on [sounds-resource.com](https://www.sounds-resource.com/) have been used instead. As such, the events described here may not be in the original Neo Geo version of the game.
+The sound files used didn't have unique names related to what they're supposed to be, so some have been generically categorized or left uncategorized.
 
 [Link to SFX folder](https://github.com/GoForce-Games/Projecte-1/tree/dev/Game%20SFX)
 [Link to Voices folder](https://github.com/GoForce-Games/Projecte-1/tree/dev/Game%20Voices)
@@ -19,7 +18,7 @@ The sound files used didn't have a name corresponding to what they're supposed t
     </tr>
     <tr>
       <td>Panic Bomber W Sound Effects (2).wav</td>
-      <td>Explosion</td>
+      <td>Characters on map screen jump into the map, causing an explosion</td>
     </tr>
     <tr>
       <td>Panic Bomber W Sound Effects (3).wav</td>
