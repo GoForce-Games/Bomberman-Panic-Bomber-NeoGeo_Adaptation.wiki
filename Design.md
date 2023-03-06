@@ -33,7 +33,7 @@ Collision design is crucial in the game as it defines the player’s gaming expe
 
 ![buroru](https://user-images.githubusercontent.com/117993994/222981203-7f33c35c-e671-4cbb-bc59-d06ed2bb50bb.png)
 
-* Pasu: Has an egg-like appearance with legs and arms, and is protected by a pink eggshell. He can pick up and throw bombs like any other "Bomberman" character.
+* Pasu: Has an egg-like appearance. He can pick up and throw bombs like any other "Bomberman" character.
 
 ![pasu](https://user-images.githubusercontent.com/117993994/222981213-f3572442-2995-4680-acb7-20216e82ccd9.png)
 
